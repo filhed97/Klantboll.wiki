@@ -21,7 +21,7 @@
 - To be able to hit the ball with the character (5)
 - To create a prototype of the football ground (2)  
  
-### Estimated velocity: 26 days/person
+### Estimated velocity: 27 days/person
 
 
 
