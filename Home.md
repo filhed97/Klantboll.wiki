@@ -6,22 +6,27 @@
 - To have a football ground 
 - The character should be designed or animated
 - To be able to control the character 
-- To be able to hit the ball with character
-- The approaches in this sprint should be deployable to a mobile phone
+- The main camera should follow the character and you are able to change the camera angle.
+- To be able to hit the ball with the character
+- The approaches in this sprint should be deployable to a mobile phone (NOT SURE TO BE DELIVERED THIS SPRINT)
+
 
 
 ## Sprint backlogs (estimation in days/person)
 - Learn basic unity (5)
 - To learn how to collaborate with git version control (5)
-- Expo website to show the approaches of the first sprint (1)
 - To find the simplest and “bugfree” way for the group to work with Github & Unity (1)
+- Expo website to show the approaches of the first sprint (1)
 - To create a character model prototype (3)
 - To create a ball (2)
-- To be able to maneuver the character model (3)
+- To be able to manoeuvre the character model (3)
+- To fix the camera that it follow the character från 3rd perspective and you can change the camera angle by touching the screen by your finger (2)
 - To be able to hit the ball with the character (5)
+- To be able to kick the ball with the character (1)
 - To create a prototype of the football ground (2)  
+  
  
-### Estimated velocity: 27 days/person
+### Estimated velocity: 30 days/person
 
 
 
