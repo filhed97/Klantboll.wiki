@@ -14,6 +14,7 @@
 - Learn basic unity (5)
 - To learn how to collaborate with git version control (5)
 - Expo website to show the approaches of the first sprint (1)
+- To find the simplest and “bugfree” way for the group to work with Github & Unity (1)
 - To create a character model prototype (3)
 - To create a ball (2)
 - To be able to maneuver the character model (3)
