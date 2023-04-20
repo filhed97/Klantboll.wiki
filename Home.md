@@ -23,10 +23,11 @@
 - To fix the camera that it follow the character från 3rd perspective and you can change the camera angle by touching the screen by your finger (2)
 - To be able to hit the ball with the character (5)
 - To be able to kick the ball with the character (1)
-- To create a prototype of the football ground (2)  
+- To create a prototype of the football arena (2)
+- To integrate all parts of first sprint in the “main scene” i unity (1)   
   
  
-### Estimated velocity: 30 days/person
+### Estimated velocity: 31 days/person
 
 
 
