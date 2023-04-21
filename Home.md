@@ -7,8 +7,7 @@
 - The character should be designed or animated
 - To be able to control the character 
 - The main camera should follow the character and you are able to change the camera angle.
-- To be able to hit the ball with the character
-- The approaches in this sprint should be deployable to a mobile phone (NOT SURE TO BE DELIVERED THIS SPRINT)
+- To be able to hit the ball by the character
 
 
 
