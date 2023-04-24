@@ -10,6 +10,7 @@ Play a local game with a working scoring system and matches. Research multiplaye
 - Camera movements (S)
 - Refine version 1 of the character (L)
 - To create a superkick powerups (M)
+- To create two more powerups: speedup & spike (M)
 - New characters (S)
 - Goal! to demonstrate that it is possible to score goals and that rounds restart but the match continues (S)
 - “Deploy” to phone, version 1 (S)
@@ -17,7 +18,7 @@ Play a local game with a working scoring system and matches. Research multiplaye
 - Timer, display a timer that stops the match when it's over (S)
   
  
-### Estimated velocity: Large stories (1), Medium stories (2), Small stories (5)
+### Estimated velocity: Large stories (1), Medium stories (3), Small stories (5)
 
 
 
