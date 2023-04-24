@@ -3,14 +3,21 @@
 
 ## Sprint goal
 
+Play a local game with a working scoring system and matches. Research multiplayer
 
 
-
-## Sprint backlogs (estimation in days/person)
- 
+## Sprint backlogs (estimation)
+- Camera movements (S)
+- Refine version 1 of the character (L)
+- To create a superkick powerups (M)
+- New characters (S)
+- Goal! to demonstrate that it is possible to score goals and that rounds restart but the match continues (S)
+- “Deploy” to phone, version 1 (S)
+- Research multiplayer, Demo the result of the research. Play against each other on two different clients locally (M)
+- Timer, display a timer that stops the match when it's over (S)
   
  
-### Estimated velocity:  days/person
+### Estimated velocity: Large stories (1), Medium stories (2), Small stories (5)
 
 
 
