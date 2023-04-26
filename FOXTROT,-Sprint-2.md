@@ -16,9 +16,10 @@ Play a local game with a working scoring system and matches. Research multiplaye
 - “Deploy” to phone, version 1 (S)
 - Research multiplayer, Demo the result of the research. Play against each other on two different clients locally (M)
 - Timer, display a timer that stops the match when it's over (S)
+- Add some sound effects to some actions such as after 'Scoring a goal' and 'Kicking the ball' (M)
   
  
-### Estimated velocity: Large stories (1), Medium stories (3), Small stories (5)
+### Estimated velocity: Large stories (1), Medium stories (4), Small stories (5)
 
 
 
