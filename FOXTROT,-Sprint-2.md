@@ -8,9 +8,8 @@ Play a local game with a working scoring system and matches. Research multiplaye
 
 ## Sprint backlogs (estimation)
 - Camera movements (S)
-- Refine version 1 of the character (L)
-- To create a superkick powerups (M)
-- To create two more powerups: speedup & spike (M)
+- To create a superkick power-ups (M)
+- To create two more power-ups: speedup & spike (M)
 - New characters (S)
 - Goal! to demonstrate that it is possible to score goals and that rounds restart but the match continues (S)
 - “Deploy” to phone, version 1 (S)
@@ -20,7 +19,7 @@ Play a local game with a working scoring system and matches. Research multiplaye
 - Create Tie-Breaker in case the match ends in a draw then golden goal should determine the winner (M)
   
  
-### Estimated velocity: Large stories (1), Medium stories (5), Small stories (5)
+### Estimated velocity:Medium stories (5), Small stories (5)
 
 
 
