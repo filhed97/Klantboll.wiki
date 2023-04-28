@@ -19,7 +19,7 @@ Play a local game with a working scoring system and matches. Research multiplaye
 - Create Tie-Breaker in case the match ends in a draw then golden goal should determine the winner (M)
   
  
-### Estimated velocity:Medium stories (5), Small stories (5)
+### Estimated velocity: Medium stories (5), Small stories (5)
 
 
 
