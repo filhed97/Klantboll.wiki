@@ -35,7 +35,7 @@
 
 ## Schedule
 ﻿﻿Sprint period: 2023-04-17 to 2023-04-21 <br>
-﻿﻿Daily scrum: 9:15 - 9:30, in sal 208 <br>
+﻿﻿Daily scrum: 08:15 - 08:30, in sal 208 <br>
 ﻿﻿Sprint demo: 2023-04-21 from 8:00 - 11:00, in sal B (Peter Weissglaas) at Electrum Kista <br>
 
 
