@@ -28,7 +28,7 @@ Play a local game with a working scoring system and matches. Research multiplaye
 
 ## Schedule
 ﻿﻿Sprint period: 2023-04-24 to 2023-04-28 <br>
-﻿﻿Daily scrum: 9:15 - 9:30, in sal 208 <br>
+﻿﻿Daily scrum: 08:15 - 08:30, in sal 208 <br>
 ﻿﻿Sprint demo: 2023-04-28 from 8:00 - 11:00, in sal B (Peter Weissglaas) at Electrum Kista <br>
 
 
