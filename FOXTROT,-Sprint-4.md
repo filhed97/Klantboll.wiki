@@ -12,12 +12,13 @@ Implement the new character into the single player game mode. Port the game to t
 - Implement multiplayer (L)
 - Icons for Power-ups (S)
 - The camera movement should be adjust to the new character, Janne (S)
+- Add AI-script on the new opponent character, AI-Janne and ensure its functionality (M) 
 - Arrange file structure in unity (M)
 - Different team should have different jersey colour (M)
 - Port the game to the web browser before the expo (M)
 
  
-### Estimated velocity: Large stories (3), Medium stories (3), Small stories (2)
+### Estimated velocity: Large stories (3), Medium stories (4), Small stories (2)
 
 
 
