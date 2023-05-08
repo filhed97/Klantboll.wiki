@@ -10,10 +10,10 @@ Implement the new character into the single player game mode. Port the game to t
 - Refine version 1 of the character, Janne :) (L)
 - To be able to kick other players, this feature should be implemented on Janne (L)
 - Implement multiplayer (L)
-- Icons för Power-ups (S)
+- Icons for Power-ups (S)
 - The camera movement should be adjust to the new character, Janne (S)
 - Arrange file structure in unity (M)
-- Different team should have different jersey color (M)
+- Different team should have different jersey colour (M)
 - Port the game to the web browser before the expo (M)
 
  
