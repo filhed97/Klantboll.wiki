@@ -7,18 +7,13 @@
 
 
 ## Sprint backlogs (estimation)
-- New characters (S)
-- To be able to kick other players (L)
-- Controls for a mobile version of the game (M)
-- Implement multiplayers feature (L)
 - Power-ups functionality should be completed (M)
 - AI-controlled characters (L)
-- Icons for Power-ups (S)
 - Winning scene at the end of the match (S)
 - VFX, e.g. graphics after scoring a goal (M)
 - Integrate all stories from sprint 2 and 3 (L) 
  
-### Estimated velocity: Large stories(4), Medium stories (3), Small stories (3)
+### Estimated velocity: Large stories(2), Medium stories (2), Small stories (1)
 
 
 
