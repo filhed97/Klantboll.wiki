@@ -164,10 +164,11 @@ Implement the new character into the single player game mode. Port the game to t
 - Add AI-script on the new opponent character, AI-Janne and ensure its functionality (M) 
 - Arrange file structure in unity (M)
 - Different team should have different jersey color (M)
+- Integration of power-ups on the AI-Janne (M)
 - Port the game to the web browser before the expo (M)
 
  
-### Estimated velocity: Large stories (3), Medium stories (4), Small stories (2)
+### Estimated velocity: Large stories (3), Medium stories (5), Small stories (2)
 
 
 
