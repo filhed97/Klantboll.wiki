@@ -157,6 +157,7 @@ Implement the new character into the single player game mode. Port the game to t
 
 ## Sprint backlogs (estimation)
 - Refine version 1 of the character, Janne :) (L)
+- Integration of the power-ups on the new character, Janne (M)
 - To be able to kick other players, this feature should be implemented on Janne (L)
 - Implement multiplayer (L)
 - Icons for Power-ups (S)
@@ -167,7 +168,7 @@ Implement the new character into the single player game mode. Port the game to t
 - Port the game to the web browser before the expo(adding a mute button, pause button and pause menu to the game) (M)
 
  
-### Estimated velocity: Large stories (3), Medium stories (4), Small stories (2)
+### Estimated velocity: Large stories (3), Medium stories (5), Small stories (2)
 
 
 
